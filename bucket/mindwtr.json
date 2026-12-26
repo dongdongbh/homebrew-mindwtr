@@ -1,12 +1,12 @@
 {
-  "version": "1.4.0",
+  "version": "1.4.1",
   "description": "Get every task and idea out of your head, then see the next thing to do. Free, open-source Getting Things Done (GTD) app. No account needed.",
   "homepage": "https://mindwtr.app",
   "license": "AGPL-3.0-only",
   "architecture": {
     "64bit": {
-      "url": "https://github.com/dongdongbh/Mindwtr/releases/download/v1.4.0/mindwtr_1.4.0_x64-setup.exe#/dl.7z",
-      "hash": "189644a5e7de32189e94241481d3dfa6334eb0e25a922412613f09981099ecc9"
+      "url": "https://github.com/dongdongbh/Mindwtr/releases/download/v1.4.1/mindwtr_1.4.1_x64-setup.exe#/dl.7z",
+      "hash": "fd62b7335ef004a3fd548a0fbcaf6a572221330c5d3856a75d424c9bd7031a2c"
     }
   },
   "bin": "Mindwtr.exe",
@@ -22,7 +22,7 @@
   "autoupdate": {
     "architecture": {
       "64bit": {
-        "url": "https://github.com/dongdongbh/Mindwtr/releases/download/v1.4.0/mindwtr_1.4.0_x64-setup.exe#/dl.7z"
+        "url": "https://github.com/dongdongbh/Mindwtr/releases/download/v1.4.1/mindwtr_1.4.1_x64-setup.exe#/dl.7z"
       }
     }
   }
